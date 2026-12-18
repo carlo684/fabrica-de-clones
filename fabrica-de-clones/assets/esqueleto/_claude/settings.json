@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "WebFetch",
+      "WebSearch",
+      "CronCreate",
+      "CronDelete",
+      "RemoteTrigger",
+      "Workflow",
+      "PushNotification",
+      "NotebookEdit",
+      "EnterWorktree",
+      "Artifact",
+      "ArtifactComments",
+      "ArtifactData",
+      "DesignSync",
+      "ScheduleWakeup",
+      "Monitor",
+      "SendMessage"
+    ]
+  }
+}

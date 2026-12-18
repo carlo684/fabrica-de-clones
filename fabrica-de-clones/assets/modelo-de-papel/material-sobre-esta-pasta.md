@@ -1,0 +1,1 @@
+O material de referência deste papel (guias, critérios de qualidade, modelos, preços e normas). A lista do que deve ter está no AGENTS.md do papel. Os arquivos que vieram com o clone são genéricos do ofício; o que é do seu negócio, você junta aqui.
