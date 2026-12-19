@@ -1,34 +1,34 @@
 # Como instalar a Fábrica de Clones
 
-A Fábrica de Clones chega pelo **marketplace Carlo Rodovalho**. Um marketplace é uma prateleira de plugins que o Claude Code lê direto do GitHub. Você adiciona a prateleira uma vez e instala o plugin **clones**, que traz a Fábrica. Daí em diante, quando a Fábrica melhorar, você recebe a versão nova pela própria prateleira.
+A Fábrica de Clones chega pelo **marketplace Negócios Agênticos**. Um marketplace é uma prateleira de plugins que o Claude Code lê direto do GitHub. Você adiciona a prateleira uma vez e instala o plugin **clones**, que traz a Fábrica. Daí em diante, quando a Fábrica melhorar, você recebe a versão nova pela própria prateleira.
 
-Endereço do marketplace: `carlo684/fabrica-de-clones`
+Endereço do marketplace: `carlo684/negocios-agenticos`
 
 ## No Claude Code (o recomendado)
 ### Jeito 1: pedir ao Claude
 1. Abra o app do Claude, na aba **Code**, e comece uma sessão nova.
 2. Cole este pedido:
 
-   > Instale para mim o plugin "clones" do marketplace carlo684/fabrica-de-clones (rode `claude plugin marketplace add carlo684/fabrica-de-clones` e depois `claude plugin install clones@carlo-rodovalho`).
+   > Instale para mim o plugin "clones" do marketplace carlo684/negocios-agenticos (rode `claude plugin marketplace add carlo684/negocios-agenticos` e depois `claude plugin install clones@negocios-agenticos`).
 
 3. Aprove quando o Claude pedir permissão para rodar os comandos.
 4. Abra uma sessão nova e digite `/clones:fabrica-de-clones`. Você também pode só pedir: "quero montar um clone".
 
 ### Jeito 2: pela tela do app
 1. Na aba Code, clique no **+** ao lado da caixa de mensagem e vá em **Plugins**.
-2. Escolha **Adicionar marketplace** e cole `carlo684/fabrica-de-clones`.
+2. Escolha **Adicionar marketplace** e cole `carlo684/negocios-agenticos`.
 3. Clique em **Sincronizar**, ache o plugin **clones** e clique em **Adicionar**.
 
 Os nomes dos botões mudam um pouco entre versões do app. Se não achar algum, use o jeito 1.
 
 ### Jeito 3: no terminal
 ```
-claude plugin marketplace add carlo684/fabrica-de-clones
-claude plugin install clones@carlo-rodovalho
+claude plugin marketplace add carlo684/negocios-agenticos
+claude plugin install clones@negocios-agenticos
 ```
 
 ### Receber as melhorias sozinho
-No Claude Code, digite `/plugin`, abra a aba **Marketplaces**, escolha **carlo-rodovalho** e ligue a atualização automática. Ela não vem ligada em marketplaces que não são da Anthropic. Sem isso, atualize quando quiser com `claude plugin update clones@carlo-rodovalho`.
+No Claude Code, digite `/plugin`, abra a aba **Marketplaces**, escolha **negocios-agenticos** e ligue a atualização automática. Ela não vem ligada em marketplaces que não são da Anthropic. Sem isso, atualize quando quiser com `claude plugin update clones@negocios-agenticos`.
 
 ## No Claude pelo app ou pelo navegador (chat), no ChatGPT e no Codex
 Esses três não leem marketplace, então instalam a skill por arquivo. Baixe o `fabrica-de-clones.zip` na página de versões do repositório (Releases).
