@@ -1,7 +1,14 @@
-# Fábrica de Clones
+# Fábrica de Clones · marketplace Carlo Rodovalho
 
-Skill que monta, limpa e confere um **clone**: um departamento agêntico pronto para um ofício (produtora de vídeo, social media, SAC, webmaster…), no Padrão Múltiplo, pronto para compartilhar.
+Plugin do Claude Code que monta, limpa e confere um **clone**: um departamento agêntico pronto para um ofício (produtora de vídeo, social media, SAC, webmaster…), no Padrão Múltiplo, pronto para compartilhar.
 
-- A skill é a pasta `fabrica-de-clones/` (o `SKILL.md` está dentro dela).
-- Como instalar no Claude Code, no Claude, no ChatGPT ou no Codex: `COMO-INSTALAR.md`.
-- Depois de instalar, digite `/fabrica-de-clones`.
+Instalar no Claude Code:
+
+```
+claude plugin marketplace add carlo684/fabrica-de-clones
+claude plugin install clones@carlo-rodovalho
+```
+
+Depois, numa sessão nova: `/clones:fabrica-de-clones`.
+
+Outras formas (app do Claude, ChatGPT, Codex): veja `COMO-INSTALAR.md`.

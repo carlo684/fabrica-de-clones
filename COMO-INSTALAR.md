@@ -1,49 +1,41 @@
 # Como instalar a Fábrica de Clones
 
-A skill vem num arquivo só, `fabrica-de-clones.zip`. Dentro dele está a pasta `fabrica-de-clones`, com o `SKILL.md`. Ela segue o padrão aberto de skills, então o mesmo arquivo serve para o Claude e para o ChatGPT.
+A Fábrica de Clones chega pelo **marketplace Carlo Rodovalho**. Um marketplace é uma prateleira de plugins que o Claude Code lê direto do GitHub. Você adiciona a prateleira uma vez e instala o plugin **clones**, que traz a Fábrica. Daí em diante, quando a Fábrica melhorar, você recebe a versão nova pela própria prateleira.
 
-**Onde ela funciona melhor:** no Claude Code. É o único lugar em que a conferência do clone roda completa, e para compartilhar um clone na Comunidade ela precisa estar completa.
+Endereço do marketplace: `carlo684/fabrica-de-clones`
 
 ## No Claude Code (o recomendado)
-**O jeito mais fácil:**
-1. Abra o app do Claude, na aba Code, e comece uma sessão nova.
-2. Anexe o `fabrica-de-clones.zip` e escreva: "Instale esta skill na minha pasta de skills do Claude Code."
-3. Feche essa sessão e abra outra.
-4. Digite `/fabrica-de-clones`.
+### Jeito 1: pedir ao Claude
+1. Abra o app do Claude, na aba **Code**, e comece uma sessão nova.
+2. Cole este pedido:
 
-**Se preferir fazer à mão:**
-1. Descompacte o ZIP.
-2. Copie a pasta `fabrica-de-clones` para a sua pasta de skills:
-   - no Windows: `C:\Users\<seu usuário>\.claude\skills\`;
-   - no Mac: `~/.claude/skills/`.
+   > Instale para mim o plugin "clones" do marketplace carlo684/fabrica-de-clones (rode `claude plugin marketplace add carlo684/fabrica-de-clones` e depois `claude plugin install clones@carlo-rodovalho`).
 
-   A pasta `.claude` fica escondida. No Windows, ative "Mostrar itens ocultos" no Explorador de Arquivos. No Mac, aperte Cmd + Shift + ponto no Finder.
-3. Abra uma sessão nova e digite `/fabrica-de-clones`.
+3. Aprove quando o Claude pedir permissão para rodar os comandos.
+4. Abra uma sessão nova e digite `/clones:fabrica-de-clones`. Você também pode só pedir: "quero montar um clone".
 
-## No Claude pelo app ou pelo navegador (chat)
-É preciso estar num plano Pro ou acima.
-1. Ligue a execução de código: Configurações → Recursos (Capabilities) → "Execução de código e criação de arquivos".
-2. Abra **Personalizar → Skills**, clique em **+**, depois em **Criar skill** e em **Enviar uma skill**. Se a barra lateral mostrar **Plugins** em vez de Personalizar, clique em **Adicionar** e depois em **Enviar plugin**.
-3. Envie o `fabrica-de-clones.zip` sem descompactar.
-4. Numa conversa nova, peça: "Use a fábrica de clones para montar um clone de …".
+### Jeito 2: pela tela do app
+1. Na aba Code, clique no **+** ao lado da caixa de mensagem e vá em **Plugins**.
+2. Escolha **Adicionar marketplace** e cole `carlo684/fabrica-de-clones`.
+3. Clique em **Sincronizar**, ache o plugin **clones** e clique em **Adicionar**.
 
-Aqui o clone sai num ZIP para você baixar. A conferência fica parcial, porque o chat não tem terminal.
+Os nomes dos botões mudam um pouco entre versões do app. Se não achar algum, use o jeito 1.
 
-## No ChatGPT
-**Planos Business, Enterprise, Edu e Healthcare:**
-1. Na barra lateral, abra **Plugins** e depois a aba **Skills**.
-2. Clique em **Adicionar** e depois em **Enviar do computador**.
-3. Envie o `fabrica-de-clones.zip`. O ChatGPT verifica o arquivo antes de liberar a skill.
+### Jeito 3: no terminal
+```
+claude plugin marketplace add carlo684/fabrica-de-clones
+claude plugin install clones@carlo-rodovalho
+```
 
-As skills não sincronizam entre o computador e o celular: instale em cada um.
+### Receber as melhorias sozinho
+No Claude Code, digite `/plugin`, abra a aba **Marketplaces**, escolha **carlo-rodovalho** e ligue a atualização automática. Ela não vem ligada em marketplaces que não são da Anthropic. Sem isso, atualize quando quiser com `claude plugin update clones@carlo-rodovalho`.
 
-**Planos Plus e Free:** o ChatGPT ainda não abre o envio de skills. Use o **Codex**, que vem nos planos do ChatGPT, do jeito que está abaixo.
+## No Claude pelo app ou pelo navegador (chat), no ChatGPT e no Codex
+Esses três não leem marketplace, então instalam a skill por arquivo. Baixe o `fabrica-de-clones.zip` na página de versões do repositório (Releases).
+- **Claude (chat), plano Pro ou acima:**
+  1. Ligue Configurações → Recursos → "Execução de código e criação de arquivos".
+  2. Abra Personalizar → Skills → **+** → Criar skill → Enviar uma skill, e envie o ZIP.
+- **ChatGPT (Business, Enterprise, Edu e Healthcare):** abra Plugins → Skills → Adicionar → Enviar do computador, e envie o ZIP.
+- **Codex:** descompacte o ZIP e copie a pasta `fabrica-de-clones` para `~/.codex/skills/`.
 
-## No Codex
-1. Descompacte o ZIP.
-2. Copie a pasta `fabrica-de-clones` para `~/.codex/skills/`. No Windows, é `C:\Users\<seu usuário>\.codex\skills\`.
-3. Reinicie o Codex.
-
-## Se não aparecer
-- Confira que dentro de `skills` ficou a pasta `fabrica-de-clones`, com o `SKILL.md` dentro dela, e não o `SKILL.md` solto.
-- Feche e abra o aplicativo, ou comece uma sessão nova.
+Fora do Claude Code, a conferência do clone fica parcial. Para compartilhar um clone na Comunidade, a conferência precisa ser completa, no Claude Code.

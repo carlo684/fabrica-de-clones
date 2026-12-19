@@ -1,0 +1,14 @@
+{
+  "name": "carlo-rodovalho",
+  "description": "Clones agênticos e ferramentas para montá-los, de Carlo Rodovalho.",
+  "owner": {
+    "name": "Carlo Rodovalho"
+  },
+  "plugins": [
+    {
+      "name": "clones",
+      "source": "./plugins/clones",
+      "description": "Fábrica de Clones: monta, limpa e confere um clone, um departamento agêntico pronto para um ofício."
+    }
+  ]
+}
